@@ -1,0 +1,18 @@
+# Temporary files
+*.bak
+*.swp
+*.swo
+*~
+
+# Logs and cache
+*.log
+.cache/
+
+# Secrets
+.env
+.env.*
+*.key
+*.pem
+
+# Archinstall credentials
+user_credentials.json
